@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TasteBite Restaurant</title>
+  <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700|Lato:400,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">TasteBite</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">&#9776;</div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <h1>TasteBite Restaurant</h1>
+      <p>Where every bite is a celebration of flavor</p>
+      <a href="#contact" class="btn book-btn">Book a Table</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container about-container">
+      <div class="about-text">
+        <h2>Our Story</h2>
+        <p>
+          TasteBite Restaurant was founded with a passion for bringing people together over exceptional food. Our journey began in a small kitchen, where Chef Elena Rossi crafted recipes inspired by her Italian heritage and global travels. Today, TasteBite is a culinary destination known for its warm ambiance, creative dishes, and heartfelt hospitality.
+        </p>
+        <h3>Meet the Chef</h3>
+        <p>
+          Chef Elena Rossi blends tradition and innovation, using the freshest ingredients to create unforgettable dining experiences. Her signature dishes reflect a love for both classic flavors and modern techniques.
+        </p>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1516685018646-5499d0a7d42f?auto=format&fit=crop&w=600&q=80" alt="Chef Elena Rossi">
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <h2>Our Menu</h2>
+      <div class="menu-grid">
+        <!-- Starters -->
+        <div class="menu-category">
+          <h3>Starters</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <h4>Bruschetta</h4>
+              <p>Grilled bread, tomatoes, basil, olive oil</p>
+              <span class="price">$8</span>
+            </div>
+            <div class="menu-item">
+              <h4>Stuffed Mushrooms</h4>
+              <p>Button mushrooms, herbed cheese, breadcrumbs</p>
+              <span class="price">$9</span>
+            </div>
+            <div class="menu-item">
+              <h4>Caprese Salad</h4>
+              <p>Fresh mozzarella, tomatoes, basil, balsamic glaze</p>
+              <span class="price">$10</span>
+            </div>
+          </div>
+        </div>
+        <!-- Main Course -->
+        <div class="menu-category">
+          <h3>Main Course</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <h4>Grilled Salmon</h4>
+              <p>Salmon fillet, lemon butter sauce, seasonal veggies</p>
+              <span class="price">$22</span>
+            </div>
+            <div class="menu-item">
+              <h4>Steak Frites</h4>
+              <p>Grilled sirloin, herb butter, crispy fries</p>
+              <span class="price">$25</span>
+            </div>
+            <div class="menu-item">
+              <h4>Risotto Primavera</h4>
+              <p>Creamy risotto, spring vegetables, parmesan</p>
+              <span class="price">$18</span>
+            </div>
+          </div>
+        </div>
+        <!-- Desserts -->
+        <div class="menu-category">
+          <h3>Desserts</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <h4>Tiramisu</h4>
+              <p>Espresso-soaked ladyfingers, mascarpone, cocoa</p>
+              <span class="price">$7</span>
+            </div>
+            <div class="menu-item">
+              <h4>Panna Cotta</h4>
+              <p>Vanilla cream, berry compote</p>
+              <span class="price">$7</span>
+            </div>
+            <div class="menu-item">
+              <h4>Chocolate Lava Cake</h4>
+              <p>Warm chocolate cake, molten center, vanilla ice cream</p>
+              <span class="price">$8</span>
+            </div>
+          </div>
+        </div>
+        <!-- Drinks -->
+        <div class="menu-category">
+          <h3>Drinks</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <h4>Classic Mojito</h4>
+              <p>White rum, mint, lime, soda</p>
+              <span class="price">$10</span>
+            </div>
+            <div class="menu-item">
+              <h4>Red Wine</h4>
+              <p>Selection of Italian reds</p>
+              <span class="price">$9</span>
+            </div>
+            <div class="menu-item">
+              <h4>Espresso</h4>
+              <p>Rich Italian espresso shot</p>
+              <span class="price">$4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Dish 1"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1464306076886-debca5e8a6b0?auto=format&fit=crop&w=400&q=80" alt="Dish 2"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="Dish 3"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=400&q=80" alt="Dish 4"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1523987355523-c7b5b0723c6a?auto=format&fit=crop&w=400&q=80" alt="Dish 5"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Dish 6"></div>
+      </div>
+      <!-- Lightbox Modal -->
+      <div class="lightbox" id="lightbox">
+        <span class="close" id="lightboxClose">&times;</span>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery Large">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container contact-container">
+      <div class="contact-form-container">
+        <h2>Contact Us</h2>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+          <button type="submit" class="btn">Send</button>
+          <div class="form-message" id="formMessage"></div>
+        </form>
+      </div>
+      <div class="map-container">
+        <h2>Find Us</h2>
+        <div class="map-responsive">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019019858978!2d-122.4194151846816!3d37.7749297797597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808c7e0e6b1b%3A0x4a0b8b8b8b8b8b8b!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus"
+            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 TasteBite Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="first.js"></script>
+</body>
+</html>
